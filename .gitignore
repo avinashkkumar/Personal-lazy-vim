@@ -1,0 +1,22 @@
+# --- Default LazyVim Ignores ---
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# --- CRITICAL: Plugin & Binary Ignores ---
+# These folders contain the actual code of the plugins and 
+# compiled binaries. You don't want these in Git.
+/lazy/
+/mason/
+/tree-sitter/
+
+# --- System & Temp Ignores ---
+*.swp
+*.swo
+undo/
+.DS_Store
